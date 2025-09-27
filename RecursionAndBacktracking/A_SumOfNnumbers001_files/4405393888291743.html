@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!-- saved from url=(0069)https://vjudge.net/problem/description/4405393888291743?1756218327000 -->
+<html class="dark-mode" style="color-scheme: dark;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title></title>
+    <script>
+  (function () {
+    try {
+      const theme = localStorage.getItem('theme') || 'auto';
+      if (theme === 'dark' || theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.classList.add('dark-mode');
+        document.documentElement.style.setProperty('color-scheme', 'dark');
+      }
+    } catch (e) {
+    }
+  })();
+</script>
+
+<script defer="" src="./c34962f1d3aaf9615fbf.js.download"></script><script defer="" src="./197ed2e1ce6cf5eb2160.js.download"></script><script defer="" src="./5ca1d677ea200f0f38c8.js.download"></script><script defer="" src="./48ce4b2321f0c43cef7f.js.download"></script><script defer="" src="./8330e355a5de7ff2e852.js.download"></script><link href="./9089e72be91e54ceb500.css" rel="stylesheet"><link href="./956678b248bbf0637887.css" rel="stylesheet"></head>
+
+<body>
+<div class="container" id="description-container"><style type="text/css">
+  .input, .output {
+      border: 1px solid #888888;
+  }
+  .output {
+      margin-bottom: 1em;
+      position: relative;
+      top: -1px;
+  }
+  .output pre, .input pre {
+      background-color: #EFEFEF;
+      line-height: 1.25em;
+      margin: 0;
+      padding: 0.25em;
+  }
+ </style>
+ <link rel="stylesheet" href="./problem-statement.css" type="text/css">
+<script>
+    window.katexOptions = {
+        delimiters: [
+          {left: '$$$$$$', right: '$$$$$$', display: true},
+          {left: '$$$', right: '$$$', display: false},
+          {left: '$$', right: '$$', display: true},
+          {left: '$', right: '$', display: false}
+        ]
+    };
+</script>
+<dd style="padding-top: 20px"><div style="padding: 0px 20px 20px;"><p>The <span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 0.6833em;"></span><span class="mord mathnormal" style="margin-right: 0.109em;">N</span></span></span></span></span>-queens puzzle is the problem of placing <span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 0.6833em;"></span><span class="mord mathnormal" style="margin-right: 0.109em;">N</span></span></span></span></span> queens on a <span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 0.6833em;"></span><span class="mord mathnormal" style="margin-right: 0.109em;">N</span></span></span></span></span>*<span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 0.6833em;"></span><span class="mord mathnormal" style="margin-right: 0.109em;">N</span></span></span></span></span> chessboard such that no two queens attack each other.</p><center> <img class="tex-graphics" src="./ee1ebc6fccb036cb47863d902152b855"> </center><p>Given an integer <span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 0.6833em;"></span><span class="mord mathnormal" style="margin-right: 0.109em;">N</span></span></span></span></span>, print all distinct solutions to the <span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 0.6833em;"></span><span class="mord mathnormal" style="margin-right: 0.109em;">N</span></span></span></span></span>-queens puzzle.</p><p>Each solution contains a distinct board configuration of the <span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 0.6833em;"></span><span class="mord mathnormal" style="margin-right: 0.109em;">N</span></span></span></span></span>-queens placement, where 'Q' and '.' both indicate a queen and an empty space respectively.</p>
+
+Since you are one of AIUB ACPC Juniors, you must solve it using the recursion.</div><h3 style="margin: 20px 20px 0 20px">Input</h3><div style="padding: 0px 20px 20px;"><p>The only line input contains one integer numbers <span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 0.6833em;"></span><span class="mord mathnormal" style="margin-right: 0.109em;">N</span></span></span></span></span> <span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>4</mn><mo>≤</mo><mi>N</mi><mo>≤</mo><mn>10</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(4 \leq N \leq 10)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 1em; vertical-align: -0.25em;"></span><span class="mopen">(</span><span class="mord">4</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="base"><span class="strut" style="height: 0.8193em; vertical-align: -0.136em;"></span><span class="mord mathnormal" style="margin-right: 0.109em;">N</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="base"><span class="strut" style="height: 1em; vertical-align: -0.25em;"></span><span class="mord">10</span><span class="mclose">)</span></span></span></span></span>.</p></div><h3 style="margin: 20px 20px 0 20px">Output</h3><div style="padding: 0px 20px 20px;"><p>Print all distinct solutions to the <span><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height: 0.6833em;"></span><span class="mord mathnormal" style="margin-right: 0.109em;">N</span></span></span></span></span>-queens puzzle in any order, and print a blank line between any two solutions.</p></div><h3 style="margin: 20px 20px 0 20px">Examples</h3><div style="padding: 0px 20px 20px;"><table class="vjudge_sample">
+<thead>
+  <tr>
+    <th>Input<span class="copier">copy</span></th>
+    <th>Output<span class="copier">copy</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><pre>4
+</pre></td>
+    <td><pre>..Q.
+Q...
+...Q
+.Q..
+
+.Q..
+...Q
+Q...
+..Q.
+</pre></td>
+  </tr>
+</tbody>
+</table>
+</div></dd></div>
+<textarea class="data-json-container" style="display: none">{"trustable":false,"prependHtml":"\u003cstyle type\u003d\u0027text/css\u0027\u003e\n  .input, .output {\n      border: 1px solid #888888;\n  }\n  .output {\n      margin-bottom: 1em;\n      position: relative;\n      top: -1px;\n  }\n  .output pre, .input pre {\n      background-color: #EFEFEF;\n      line-height: 1.25em;\n      margin: 0;\n      padding: 0.25em;\n  }\n \u003c/style\u003e\n \u003clink rel\u003d\"stylesheet\" href\u003d\"//codeforces.org/s/96598/css/problem-statement.css\" type\u003d\"text/css\" /\u003e\n\u003cscript\u003e\n    window.katexOptions \u003d {\n        delimiters: [\n          {left: \u0027$$$$$$\u0027, right: \u0027$$$$$$\u0027, display: true},\n          {left: \u0027$$$\u0027, right: \u0027$$$\u0027, display: false},\n          {left: \u0027$$\u0027, right: \u0027$$\u0027, display: true},\n          {left: \u0027$\u0027, right: \u0027$\u0027, display: false}\n        ]\n    };\n\u003c/script\u003e\n","sections":[{"title":"","value":{"format":"HTML","content":"\u003cp\u003eThe $$$N$$$-queens puzzle is the problem of placing $$$N$$$ queens on a $$$N$$$*$$$N$$$ chessboard such that no two queens attack each other.\u003c/p\u003e\u003ccenter\u003e \u003cimg class\u003d\"tex-graphics\" src\u003d\"CDN_BASE_URL/ee1ebc6fccb036cb47863d902152b855\" style\u003d\"max-width: 100.0%;max-height: 100.0%;\"\u003e \u003c/center\u003e\u003cp\u003eGiven an integer $$$N$$$, print all distinct solutions to the $$$N$$$-queens puzzle.\u003c/p\u003e\u003cp\u003eEach solution contains a distinct board configuration of the $$$N$$$-queens placement, where \u0027Q\u0027 and \u0027.\u0027 both indicate a queen and an empty space respectively.\u003c/p\u003e\n\nSince you are one of AIUB ACPC Juniors, you must solve it using the recursion."}},{"title":"Input","value":{"format":"HTML","content":"\u003cp\u003eThe only line input contains one integer numbers $$$N$$$ $$$(4 \\leq N \\leq 10)$$$.\u003c/p\u003e"}},{"title":"Output","value":{"format":"HTML","content":"\u003cp\u003ePrint all distinct solutions to the $$$N$$$-queens puzzle in any order, and print a blank line between any two solutions.\u003c/p\u003e"}},{"title":"Examples","value":{"format":"HTML","content":"\u003ctable class\u003d\u0027vjudge_sample\u0027\u003e\n\u003cthead\u003e\n  \u003ctr\u003e\n    \u003cth\u003eInput\u003c/th\u003e\n    \u003cth\u003eOutput\u003c/th\u003e\n  \u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n  \u003ctr\u003e\n    \u003ctd\u003e\u003cpre\u003e4\n\u003c/pre\u003e\u003c/td\u003e\n    \u003ctd\u003e\u003cpre\u003e..Q.\nQ...\n...Q\n.Q..\n\n.Q..\n...Q\nQ...\n..Q.\n\u003c/pre\u003e\u003c/td\u003e\n  \u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\n"}}]}</textarea>
+
+<script type="text/javascript">basePath = "";</script>
+<script defer="" src="./vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon="{&quot;rayId&quot;:&quot;9754f68589945f33&quot;,&quot;version&quot;:&quot;2025.8.0&quot;,&quot;r&quot;:1,&quot;token&quot;:&quot;cbda702c6a634090aafa4717574879a5&quot;,&quot;serverTiming&quot;:{&quot;name&quot;:{&quot;cfExtPri&quot;:true,&quot;cfEdge&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfL4&quot;:true,&quot;cfSpeedBrain&quot;:true,&quot;cfCacheStatus&quot;:true}}}" crossorigin="anonymous"></script>
+
+
+</body></html>
